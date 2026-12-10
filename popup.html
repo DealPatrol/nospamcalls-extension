@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>NoSpamCalls</h1>
+    <p class="tagline">Spam &amp; scam number lookup</p>
+  </header>
+
+  <section>
+    <button id="scanPage" class="primary">Scan this page for numbers</button>
+    <div id="pageResults" class="results hidden"></div>
+  </section>
+
+  <section>
+    <label for="numberInput">Look up a number</label>
+    <div class="row">
+      <input id="numberInput" type="tel" placeholder="(555) 123-4567" />
+      <button id="lookup">Look up</button>
+    </div>
+    <div class="row">
+      <button id="report">Report as spam</button>
+    </div>
+  </section>
+
+  <section>
+    <label for="textInput">Check a text message for scams</label>
+    <textarea id="textInput" rows="4" placeholder="Paste the suspicious text…"></textarea>
+    <button id="scanText" class="primary">Scan text</button>
+    <div id="textResult" class="result hidden"></div>
+  </section>
+
+  <footer>
+    <a href="https://nospamcalls.vercel.app" target="_blank" rel="noopener">Open NoSpamCalls ↗</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
